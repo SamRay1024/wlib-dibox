@@ -2,6 +2,8 @@
 
 DiBox est un conteneur d'injection de dépendances. Il suit la directive [PSR-11](https://www.php-fig.org/psr/psr-11/).
 
+> 🚀 **DiBox est au coeur de [wlib/application](https://github.com/SamRay1024/wlib-application)** que vous pouvez exploiter avec une structure clé en main pour démarrer votre prochain projet via [wlib/skeleton](https://github.com/SamRay1024/wlib-skeleton).
+
 ## Installation
 
 ```shell
