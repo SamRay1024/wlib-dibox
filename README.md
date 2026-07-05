@@ -8,6 +8,8 @@ DiBox est un conteneur d'injection de dépendances. Il suit la directive [PSR-11
 composer require wlib/dibox
 ```
 
+**Prérequis :** PHP 7.4
+
 ## Utilisation
 
 ```php
