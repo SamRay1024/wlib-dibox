@@ -43,7 +43,7 @@ use Psr\Container\NotFoundExceptionInterface;
  */
 class DiNotFoundException extends \Exception implements NotFoundExceptionInterface
 {
-	public function __construct(string $sAbstract, int $code = 0, \Throwable $previous = null)
+	public function __construct(string $sAbstract, int $code = 0, ?\Throwable $previous = null)
 	{
 		parent::__construct(
 			'Dependency "'. $sAbstract .'" not found.', $code, $previous
